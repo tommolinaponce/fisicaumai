@@ -1,0 +1,9 @@
+title: Física UMAI
+description: Guías teóricas de Física
+lang: es
+markdown: kramdown
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
